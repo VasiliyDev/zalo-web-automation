@@ -1,0 +1,15 @@
+{
+  "name": "zalo-bridge",
+  "version": "1.0.0",
+  "main": "bridge.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["zalo", "automation", "puppeteer", "cdp"],
+  "author": "",
+  "license": "ISC",
+  "description": "Automate Zalo Web (list/read/send messages) via the Chrome DevTools Protocol and puppeteer-core.",
+  "dependencies": {
+    "puppeteer-core": "^23.11.1"
+  }
+}
